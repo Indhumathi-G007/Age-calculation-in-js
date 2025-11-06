@@ -1,0 +1,15 @@
+*{
+ 
+}
+.b{
+    display:flex;
+    gap: 100px;
+   
+}
+#result{
+    border-width: 20px;
+}
+.b1{
+    display: flex;
+    gap: 12px;
+}
